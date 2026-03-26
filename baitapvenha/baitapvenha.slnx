@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="baitapvenha/baitapvenha.vcxproj" Id="9bd88c26-67b2-4d1e-9f6a-397801bb4692" />
+</Solution>
